@@ -17,3 +17,5 @@ My main interests are digital design and verification, and I'm working toward De
 | [WaferIQ](https://github.com/prishajude/waferiq-semiconductor-yield-analytics) | Lot-yield excursion detection and investigation tracking on AWS serverless (team) |
 
 Earlier coursework: [op-amp AGC study (LTspice)](https://github.com/prishajude/opamp-agc-circuit-study)
+
+[Portfolio](https://prishajude.github.io) · [Résumés](https://prishajude.github.io/resume/) · [Email](mailto:prisha.jude@gmail.com)
