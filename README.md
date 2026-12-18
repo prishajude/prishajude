@@ -1,6 +1,6 @@
 ## Prisha Jude
 
-B.Tech Electronics Engineering (VLSI Design & Technology) at VIT Chennai, graduating 2028.
+B.Tech VLSI at VIT Chennai, graduating 2028.
 My main interests are digital design and verification, and I'm working toward Design-for-Testability (DFT) and EDA R&D.
 
 **Working with:** Verilog / SystemVerilog · Icarus Verilog · Yosys · OpenROAD · Cadence Virtuoso (schematic + Spectre) · LTspice · Python
