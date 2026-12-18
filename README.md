@@ -18,4 +18,4 @@ My main interests are digital design and verification, and I'm working toward De
 
 Earlier coursework: [op-amp AGC study (LTspice)](https://github.com/prishajude/opamp-agc-circuit-study)
 
-[Portfolio](https://prishajude.github.io) · [Resume](https://prishajude.github.io/resume/) · [LinkedIn](https://www.linkedin.com/in/prisha-jude-9a6788337/) · [Email](mailto:prisha.jude@gmail.com)
+[Portfolio](https://prishajude.github.io/resume/) · [Resume](https://prishajude.github.io/resume/resume/) · [LinkedIn](https://www.linkedin.com/in/prisha-jude-9a6788337/) · [Email](mailto:prisha.jude@gmail.com)
